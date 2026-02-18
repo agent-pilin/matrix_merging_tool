@@ -1,0 +1,8 @@
+input_count_tables: [/home/scipio/eval_tools/merge_count_tables/test_result/input/X081460_08_1_0.05_merged_counts.tsv, /home/scipio/eval_tools/merge_count_tables/test_result/input/X081460_08_2_0.05_merged_counts.tsv]
+whitelist_files: [/home/scipio/eval_tools/merge_count_tables/test_result/input/X081460_08_1_0.05_auto_whitelist_distance.txt, all]
+
+output_count_table: /home/scipio/eval_tools/merge_count_tables/test_result/output/merged_count_table.tsv
+output_log: /home/scipio/eval_tools/merge_count_tables/test_result/output/finished_successfully.log
+
+slice_nb: 100
+input_format: large
